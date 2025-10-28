@@ -1,8 +1,11 @@
 {
-  "name": "f1-mcp-server",
+  "name": "@iflow-mcp/f1-mcp-server",
   "version": "1.0.0",
   "description": "Formula One MCP server using FastF1",
   "main": "build/index.js",
+  "bin": {
+    "f1-mcp-server": "build/index.js"
+  },
   "type": "module",
   "scripts": {
     "build": "tsc && chmod +x build/index.js",
